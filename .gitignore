@@ -1,0 +1,16 @@
+# Local .terraform folder (binaries)
+.terraform/
+
+# State files (Contains secrets!)
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+
+# Sensitive variables
+*.tfvars
+*.tfvars.json
+
+# Ignore variables that might contain secrets
+secrets.tfvars
